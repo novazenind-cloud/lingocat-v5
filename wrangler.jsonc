@@ -1,1 +1,16 @@
-{"name":"lingocat-v5","main":"worker.js","compatibility_date":"2025-12-01","assets":{"directory":"./public","binding":"ASSETS"},"triggers":{"crons":["0 3 * * *"]}}
+{
+  "name": "lingocat-v5",
+  "main": "worker.js",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "triggers": {
+    "crons": ["0 3 * * *"]
+  },
+  "ai": {
+    "binding": "AI"
+  }
+}
+
